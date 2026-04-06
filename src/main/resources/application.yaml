@@ -1,0 +1,11 @@
+spring:
+  application:
+    name: app
+  cloud:
+    config:
+      enabled: false
+  liquibase:
+    change-log: classpath:/db/changelog/db.changelog-master.xml
+  docker:
+    compose:
+      enabled: false
